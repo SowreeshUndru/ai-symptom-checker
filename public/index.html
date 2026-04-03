@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Symptom Checker</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Axios CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🩺 AI Symptom Checker</h1>
+
+    <textarea id="symptoms" placeholder="Enter your symptoms..."></textarea>
+
+    <button onclick="checkSymptoms()">Check Symptoms</button>
+
+    <div id="loading" class="hidden">Checking...</div>
+
+    <div id="result" class="result hidden">
+      <h2>Symptoms Summary</h2>
+      <p id="summary"></p>
+
+      <h2>Possible Conditions</h2>
+      <ul id="conditions"></ul>
+
+      <h2>Recommended Next Steps</h2>
+      <div id="steps"></div>
+
+      <h2>Emergency Signs</h2>
+      <div id="emergency"></div>
+
+      <h2>⚠ Disclaimer</h2>
+      <p id="disclaimer" class="disclaimer"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
